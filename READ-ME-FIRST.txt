@@ -1,0 +1,4 @@
+﻿GapFinder now runs on Next.js + Supabase + Groq.
+Read README.md for the live schema decision, environment setup, and verification limits.
+Do not rerun supabase-schema-from-rebuild.sql. No existing schema/data was deleted.
+Use a real Supabase email/password account; the previous local login was removed.

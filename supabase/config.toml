@@ -1,0 +1,5 @@
+project_id = "lnrfzcpvzqwuwokfnbgv"
+
+[functions.gapfinder-ai]
+verify_jwt = false
+# Function validates bearer tokens with Supabase Auth getUser before any operation.
